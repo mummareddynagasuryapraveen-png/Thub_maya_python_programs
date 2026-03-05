@@ -1,0 +1,6 @@
+seconds = int(input().strip())
+hours = seconds // 3600
+minutes = (seconds % 3600) // 60
+secs = seconds % 60
+print(f"H:M:S-{hours}:{minutes}:{secs}")
+
